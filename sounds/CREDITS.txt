@@ -1,0 +1,16 @@
+環境音の出典（いずれも CC0 またはパブリックドメイン。ループ化と音量調整の加工あり）
+
+rain.ogg   : "Amb Rain Loop 2" (CC0)
+             https://opengameart.org/content/amb-rain-loop-2
+rain-heavy.ogg : "Rain (loopable)" (CC0)
+             https://opengameart.org/content/rain-loopable
+waves.ogg  : "Beach Ocean Waves" (CC0, jasinski の録音) を組み合わせて加工
+             https://opengameart.org/content/beach-ocean-waves
+stream.ogg : "stream-river-water-up-close" by jackthemurray (CC0)
+             https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav
+fire.ogg   : "Fireplace Sound Loop" (CC0)
+             https://opengameart.org/content/fireplace-sound-loop
+
+合図の音 chimes/ （CC0。音の高さ・速さ・音量の加工あり）
+melody*.ogg : "Bell arpeggio 24"  https://opengameart.org/content/bell-arpeggio-24
+steel.ogg : "Music Jingles" by Kenney (CC0)  https://opengameart.org/content/85-short-music-jingles
